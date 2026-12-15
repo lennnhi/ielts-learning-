@@ -1,6 +1,6 @@
 // Cấu hình Supabase trong README.md trước khi sử dụng đăng nhập.
-const SUPABASE_URL = "YOUR_SUPABASE_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://hiedeagnsyiysrcpgzhd.supabase.co/rest/v1/";
+const SUPABASE_ANON_KEY = "sb_publishable_6VZf_f17D9tavckw3Qxnhw_rZqSlNG1";
 const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_ANON_KEY.startsWith("YOUR_");
 const db = configured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 const $ = id => document.getElementById(id);
